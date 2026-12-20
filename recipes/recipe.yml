@@ -23,7 +23,6 @@ modules:
         - fd-find
         - ripgrep
         - zoxide
-        - direnv
         - ugrep
         - wtype
         - ncdu
@@ -31,8 +30,4 @@ modules:
         - bat
         - eza
         # pkgs
-        - podlet
-        - podman-compose
-        - qemu-kvm
-        - qemu-img
         - nix-core
